@@ -48,7 +48,17 @@ command = "clipboard_copy"
 mode = "t"
 
 [[keymaps]]
+key = "ctrl+insert"
+command = "clipboard_copy"
+mode = "t"
+
+[[keymaps]]
 key = "ctrl+shift+v"
+command = "clipboard_paste"
+mode = "t"
+
+[[keymaps]]
+key = "shift+insert"
 command = "clipboard_paste"
 mode = "t"
 
